@@ -14,7 +14,13 @@ Which leads to the next topic...
 
 ### Freedom From Details
 
-If you or your organization is focusing on building an SDN application 
+If you or your organization is focusing on building an SDN application that provides some intelligent type of policy-based functionality, you don't want to waste your time and resources on the details of plumbing the network to perform rudimentary tasks. In fact, the whole point of being 'software-defined' is that you can leverage other components to do the dirty work for you - the nitty gritty details.
+
+Consider what it took to build software in the past: functionality that everybody used, such as hash tables, linked lists, database access layers, networking protocols. These details had to be developed over and over again.
+
+But not so today. Today in software we have libraries or JARs that implement these details for us, and we use these pre-existing components every time we develop software.
+
+The same is true with Brocade's SDN controller. Applications such as Path Explorer, Element Management System, and Flow Optimizer provide implementation details, which means that we SDN application developers don't need to.   
 
 ### Intents
 
