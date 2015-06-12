@@ -4,9 +4,17 @@ We all have the opportunity to build SDN applications on different versions of t
 
 I believe that the controller choice matters. In the following sections I hope to explain why.
 
+### Archetypes
+
+When MD-SAL first poked its nose over the horizon, us SDN developers were required to build everything from scratch - directories for model, provider, etc; and feature and pom xml files for defining the components and dependencies of our application. Then thankfully the ODL MD-SAL development community created a Maven archetype for building MD-SAL applications, which would handle all of this for us. That was a major leap forward.
+
+However, not all archetypes are created equal. The best evidence of this fact is that ODL itself has made multiple attempts at providing a good archetype. Some were too complicated for any but the most advanced MD-SAL insider. Others are so simple and bland as to not provide enough of the framework, such that doing things like connecting to the Data Broker or handling RPCs required building again from scratch.
+
+The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make the idea of creating MD-SAL applications a plausible goal.
+
 ### Layers
 
-On of the major 'selling points', if you will, of ODL and its use of MD-SAL technology at its core, is the idea that this technology makes it easier to build layers of functionality on top of each other. Of course this has always been *possible*. But MD-SAL provides a structure and a standard way of doing this.
+One of the major 'selling points', if you will, of ODL and its use of MD-SAL technology at its core, is the idea that this technology makes it easier to build layers of functionality on top of each other. Of course this has always been *possible*. But MD-SAL provides a structure and a standard way of doing this.
 
 A case in point is the Path Explorer application, provided by Brocade. For developers interested in developing applications on top of an Openflow network, this application provides connectivity between two hosts in the network, allowing the application developer to focus on the functions that are important, rather than having to worry about the low-level details of the underlying networking devices and protocols.
 
