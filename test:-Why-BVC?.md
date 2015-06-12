@@ -4,13 +4,18 @@ We all have the opportunity to build SDN applications on different versions of t
 
 I believe that the controller choice matters. In the following sections I hope to explain why.
 
-### Archetypes
+### MD-SAL Archetypes
 
 When MD-SAL first poked its nose over the horizon, us SDN developers were required to build everything from scratch - directories for model, provider, etc; and feature and pom xml files for defining the components and dependencies of our application. Then thankfully the ODL MD-SAL development community created a Maven archetype for building MD-SAL applications, which would handle all of this for us. That was a major leap forward.
 
 However, not all archetypes are created equal. The best evidence of this fact is that ODL itself has made multiple attempts at providing a good archetype. Some were too complicated for any but the most advanced MD-SAL insider. Others are so simple and bland as to not provide enough of the framework, such that doing things like connecting to the Data Broker or handling RPCs required building again from scratch.
 
-The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make the idea of creating MD-SAL applications a plausible goal.
+The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make creating MD-SAL applications a much easier task.
+
+Another issue with the ODL MD-SAL archetypes is that both the archetypes and the ODL which they use are regularly changing. These archetypes tend to be built against the latest build of ODL. Consequently, when ODL makes a significant change of some type, the archetype will break. This can obviously be a problem, as you don't know at any point in time if the archetype is actually going to work or not.
+
+In contrast, using the Brocade repository for ODL guarantees a fixed version of both the ODL components and the archetypes. Consequently consistency is guaranteed and builds will work throughout the lifetime of the version of the Brocade SDN Controller that you are using. And when you move to a newer version, you know that that archetype will work with the associated ODL as well.
+
 
 ### Layers
 
