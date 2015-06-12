@@ -27,6 +27,7 @@ Another example of this layering is the Flow Optimizer application. The flow opt
 
 What we are talking about here is that the Brocade SDN Controller allows the application developer to enjoy **freedom from worrying about the details**, instead being able to focus energy and resources on the tasks that are central to the application itself.
 
+### Freedom From Details
 
 If you or your organization is focusing on building an SDN application that provides some intelligent type of policy-based functionality, you don't want to waste your time and resources on the details of plumbing the network to perform rudimentary tasks. In fact, the whole point of being 'software-defined' is that you can leverage other components to do the dirty work for you - the nitty gritty details.
 
