@@ -16,7 +16,6 @@ Another issue with the ODL MD-SAL archetypes is that both the archetypes and the
 
 In contrast, using the Brocade repository for ODL guarantees a fixed version of both the ODL components and the archetypes. Consequently consistency is guaranteed and builds will work throughout the lifetime of the version of the Brocade SDN Controller that you are using. And when you move to a newer version, you know that that archetype will work with the associated ODL as well.
 
-
 ### Layers
 
 One of the major 'selling points', if you will, of ODL and its use of MD-SAL technology at its core, is the idea that this technology makes it easier to build layers of functionality on top of each other. Of course this has always been *possible*. But MD-SAL provides a structure and a standard way of doing this.
