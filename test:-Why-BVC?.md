@@ -12,6 +12,8 @@ However, not all archetypes are created equal. The best evidence of this fact is
 
 The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make creating MD-SAL applications a much easier task.
 
+![sample archetype image](https://github.com/BRCDcomm/BVC/blob/master/images/sample-archetype.PNG?raw=true)
+
 Another issue with the ODL MD-SAL archetypes is that both the archetypes and the ODL which they use are regularly changing. These archetypes tend to be built against the latest build of ODL. Consequently, when ODL makes a significant change of some type, the archetype will break. This can obviously be a problem, as you don't know at any point in time if the archetype is actually going to work or not.
 
 In contrast, using the Brocade repository for ODL guarantees a fixed version of both the ODL components and the archetypes. Consequently consistency is guaranteed and builds will work throughout the lifetime of the version of the Brocade SDN Controller that you are using. And when you move to a newer version, you know that that archetype will work with the associated ODL as well.
