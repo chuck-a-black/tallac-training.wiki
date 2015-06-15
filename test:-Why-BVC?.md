@@ -12,7 +12,7 @@ However, not all archetypes are created equal. The best evidence of this fact is
 
 The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make creating MD-SAL applications a much easier task.
 
-![sample archetype image](https://github.com/BRCDcomm/BVC/blob/master/images/sample-archetype.PNG?raw=true)
+![sample archetype image](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/sample-archetype.PNG)
 
 Another issue with the ODL MD-SAL archetypes is that both the archetypes and the ODL which they use are regularly changing. These archetypes tend to be built against the latest build of ODL. Consequently, when ODL makes a significant change of some type, the archetype will break. This can obviously be a problem, as you don't know at any point in time if the archetype is actually going to work or not.
 
