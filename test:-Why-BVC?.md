@@ -36,6 +36,8 @@ A case in point is the Path Explorer application, provided by Brocade. For devel
 
 ![bvc-layers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/layers.PNG)
 
+The figure above shows the Path Explorer providing host-to-host connectivity using Openflow on devices in the network. Notice that your application - and other applications as well - need not worry about details regarding topology, paths, etc. - that capability is contained within the Path Explorer application. And the applications above can utilize that functionality, rather than having to implement it themselves. This is the value of layering.
+
 Another example of this layering is the Flow Optimizer application. The flow optimizer allows an administrator to create profiles that cause traffic to be dropped, redirected, metered, and marked (for prioritization). This application also presents a handy REST API for creating these profiles. Consequently, the application developer can create policy-based applications at a high level of abstraction, and allow the Flow Optimizer application to handle the details of setting these traffic parameters on the devices themselves.
 
 What we are talking about here is that the Brocade SDN Controller allows the application developer to enjoy **freedom from worrying about the details**, instead being able to focus energy and resources on the tasks that are central to the application itself.
