@@ -38,6 +38,16 @@ The same is true with Brocade's SDN controller. Applications such as Path Explor
 
 ### Intents
 
+In the domain of SDN controllers and technology, it seems like all we hear about is the idea of 'intents':
 
+* **ONF NBI WG**: The north-bound interface (NBI) working group in ONF is focused on "intents".
+* **ONOS**: The ONOS controller has specific "intents" APIs.
+* **Vendors**: Many vendors are supporting "intents"-based functionality and APIs in their proprietary controllers.
+
+So where does the Brocade SDN controller stand regarding this idea of "intents"? As it turns out, the applications added to the ODL controller by Brocade provide intents-type of APIs. So when you use an application such as the Path Explorer, and request that the controller create a path between two end nodes, you are really specifying a host-level intent, and the Path Explorer is providing that intent-type of functionality. In the same way, when you use the Flow Optimizer, you are specifying "intents" for QoS and other characteristics for traffic patterns in the network.
+
+You specify the intentions, and the network turns those intentions into network reality.
+
+So although the Brocade SDN controller doesn't specify them by the name "intents", it is actually implementing exactly that.
 
 ### Declarative not Imperative
