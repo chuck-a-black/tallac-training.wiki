@@ -18,6 +18,16 @@ Another issue with the ODL MD-SAL archetypes is that both the archetypes and the
 
 In contrast, using the Brocade repository for ODL guarantees a fixed version of both the ODL components and the archetypes. Consequently consistency is guaranteed and builds will work throughout the lifetime of the version of the Brocade SDN Controller that you are using. And when you move to a newer version, you know that that archetype will work with the associated ODL as well.
 
+### Stability
+
+One of the issues related to building against OpenDaylight alone is choosing which build of ODL to use. 
+
+* **The latest?** How much testing has been done on the latest? Quite often, things are broken during mid-cycle, as changes are made for supporting a newer version of this or that dependency, code may break and cause disruption to your development cycle.
+
+* **The latest stable version?** This is certainly safer. But how stable is this version? How much testing has it undergone? 
+
+This is the age-old question related to open source projects, and is often why organizations tend to favor versions that have gone through the extra testing required for release by a major vendor. Brocades performs extra testing on released versions of ODL, which still keeping pace with the regular release cycles of ODL. Meaning that you get a version of the software that is both up-to-date, and thoroughly tested. Tools (such as the archetypes) will just work - no issues related to version or dependency changes making your code no longer work.
+
 ### Layers
 
 One of the major 'selling points', if you will, of ODL and its use of MD-SAL technology at its core, is the idea that this technology makes it easier to build layers of functionality on top of each other. Of course this has always been *possible*. But MD-SAL provides a structure and a standard way of doing this.
