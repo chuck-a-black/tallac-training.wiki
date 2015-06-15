@@ -34,6 +34,8 @@ One of the major 'selling points', if you will, of ODL and its use of MD-SAL tec
 
 A case in point is the Path Explorer application, provided by Brocade. For developers interested in developing applications on top of an Openflow network, this application provides connectivity between two hosts in the network, allowing the application developer to focus on the functions that are important, rather than having to worry about the low-level details of the underlying networking devices and protocols.
 
+![bvc-layers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/layers.PNG)
+
 Another example of this layering is the Flow Optimizer application. The flow optimizer allows an administrator to create profiles that cause traffic to be dropped, redirected, metered, and marked (for prioritization). This application also presents a handy REST API for creating these profiles. Consequently, the application developer can create policy-based applications at a high level of abstraction, and allow the Flow Optimizer application to handle the details of setting these traffic parameters on the devices themselves.
 
 What we are talking about here is that the Brocade SDN Controller allows the application developer to enjoy **freedom from worrying about the details**, instead being able to focus energy and resources on the tasks that are central to the application itself.
