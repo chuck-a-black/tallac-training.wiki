@@ -56,7 +56,16 @@ But not so today. Today in software we have libraries or JARs that implement the
 
 The same is true with Brocade's SDN controller. Applications such as Path Explorer, Element Management System, and Flow Optimizer provide implementation details, which means that we SDN application developers don't need to. 
 
-![Freedom from Details](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/freedom-details.PNG)  
+![Freedom from Details](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/freedom-details.PNG)
+
+In the image above, Path Explorer takes care of the details of:
+
+* **Flows:** Setting flow modifications in networking devices in the path between two hosts.
+* **Versions:** Setting flows appropriate for devices, whether they support OF 1.0 or 1.3.
+
+Note also that Path Explorer has an asterisk(*) next to the name, and that we have placed a device supporting NETCONF into the mix. This is not supported today, but it is certainly conceivable that Path Explorer could support the creation of paths across devices that supported NETCONF. For example, a NETCONF router in the path between the two hosts could have a static route set to enable communication between devices, if it did not already exist.
+
+The point of the figure and of this discussion, however, is that the application writer is able to ignore the details of device communication - the "how" - and concentrate instead on the purpose and intentions of the application itself.
 
 ### Intents
 
