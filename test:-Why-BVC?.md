@@ -90,3 +90,11 @@ The figure above shows the 'intent' level of API provided by the Path Explorer a
 The concept of 'intents' points us in the direction of creating software applications that are 'declarative' in nature, which leads to the following topic...
 
 ### Declarative not Imperative
+
+Most of us are familiar with the idea of 'declarative' programming languages. The idea of declarative languages is that the developer specifies 'what' result is desired; and the system is responsible for determining 'how' that desired result is to be accomplished.
+
+This is fundamentally what is true with an intents-based interface. You specify the desired result - e.g. connectivity between two hosts - and the system (in this case, the Path Explorer and Brocade SDN Controller) makes that goal happen. In the case above, it does so by setting flow table entries on the switches in the shortest path between the two hosts.
+
+One of the main complaints lodged against SDN, and against Openflow in particular, is that the controller provides only a very low-level interface between specific devices and the application programmer. This situation causes the SDN application developer to specify precisely how the device is to behave. In many cases, this required focus on the 'how' details has made it difficult for SDN application developers to make significant progress towards creating newer and better networking solutions.
+
+Thankfully the Brocade SDN Controller, with the declarative interfaces of the Path Explorer and Flow Optimizer, has made it possible for SDN application developers to focus on turning their innovative SDN ideas into real-world solutions, without having to worry about the details of devices or the imperative nature of other SDN APIs today.
