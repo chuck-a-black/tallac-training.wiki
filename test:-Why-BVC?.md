@@ -79,6 +79,8 @@ So where does the Brocade SDN controller stand regarding this idea of "intents"?
 
 You specify the intentions, and the network turns those intentions into network reality.
 
+![intents](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/intents.PNG)
+
 So although the Brocade SDN controller doesn't specify them by the name "intents", it is actually implementing exactly that.
 
 ### Declarative not Imperative
