@@ -46,6 +46,8 @@ Another example of this layering is the Flow Optimizer application. The flow opt
 
 The above diagram shows an application which is able to concentrate on its core value - providing a robust and innovative policy-based solution - by making use of the Flow Optimizer layer below, which takes care of the details of device communication. Thus allowing the application to concentrate on its own value proposition.
 
+On that topic of the details of device communication...
+
 ### Freedom from Details
 
 If you or your organization is focusing on building an SDN application that provides some intelligent type of policy-based functionality, you don't want to waste your time and resources on the details of plumbing the network to perform rudimentary tasks. In fact, the whole point of being 'software-defined' is that you can leverage other components to do the dirty work for you - the nitty gritty details.
@@ -66,6 +68,8 @@ In the image above, Path Explorer takes care of the details of:
 Note also that Path Explorer has an asterisk(*) next to the name, and that we have placed a device supporting NETCONF into the mix. This is not supported today, but it is certainly conceivable that Path Explorer could support the creation of paths across devices that supported NETCONF. For example, a NETCONF router in the path between the two hosts could have a static route set to enable communication between devices, if it did not already exist.
 
 The point of the figure and of this discussion, however, is that the application writer is able to ignore the details of device communication - the "how" - and concentrate instead on the purpose and intentions of the application itself.
+
+Speaking of intentions...
 
 ### Intents
 
