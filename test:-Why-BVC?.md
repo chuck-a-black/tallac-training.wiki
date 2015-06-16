@@ -81,6 +81,8 @@ You specify the intentions, and the network turns those intentions into network 
 
 ![intents](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/intents.PNG)
 
-So although the Brocade SDN controller doesn't specify them by the name "intents", it is actually implementing exactly that.
+The figure above shows the 'intent' level of API provided by the Path Explorer and the Flow Optimizer. So although the Brocade SDN controller doesn't specify them by the name "intents", it is actually implementing exactly that.
+
+The concept of 'intents' points us in the direction of creating software applications that are 'declarative' in nature, which leads to the following topic...
 
 ### Declarative not Imperative
