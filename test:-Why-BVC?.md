@@ -28,21 +28,25 @@ One of the issues related to building against OpenDaylight alone is choosing whi
 
 This is the age-old question related to open source projects, and is often why organizations tend to favor versions that have gone through the extra testing required for release by a major vendor. Brocades performs extra testing on released versions of ODL, which still keeping pace with the regular release cycles of ODL. Meaning that you get a version of the software that is both up-to-date, and thoroughly tested. Tools (such as the archetypes) will just work - no issues related to version or dependency changes making your code no longer work.
 
+And to clarify - this is not a slam on open source projects in general, or on OpenDaylight in particular. There is nothing inherently wrong with the fluid and dynamic nature of open source projects. We are used to this and accept it, and even welcome it because it gets us so features and capabilities much faster than would otherwise be possible. However at some point, there is value in having a solid, stable, unmoving foundation; and this is what the Brocade SDN Controller provides.
+
 ### Layers
 
 One of the major 'selling points', if you will, of ODL and its use of MD-SAL technology at its core, is the idea that this technology makes it easier to build layers of functionality on top of each other. Of course this has always been *possible*. But MD-SAL provides a structure and a standard way of doing this.
 
 A case in point is the Path Explorer application, provided by Brocade. For developers interested in developing applications on top of an Openflow network, this application provides connectivity between two hosts in the network, allowing the application developer to focus on the functions that are important, rather than having to worry about the low-level details of the underlying networking devices and protocols.
 
-![bvc-layers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/layers.PNG)
+![bvc-layers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/layers-pe.PNG)
 
 The figure above shows the Path Explorer providing host-to-host connectivity using Openflow on devices in the network. Notice that your application - and other applications as well - need not worry about details regarding topology, paths, etc. - that capability is contained within the Path Explorer application. And the applications above can utilize that functionality, rather than having to implement it themselves. This is the value of layering.
 
 Another example of this layering is the Flow Optimizer application. The flow optimizer allows an administrator to create profiles that cause traffic to be dropped, redirected, metered, and marked (for prioritization). This application also presents a handy REST API for creating these profiles. Consequently, the application developer can create policy-based applications at a high level of abstraction, and allow the Flow Optimizer application to handle the details of setting these traffic parameters on the devices themselves.
 
-What we are talking about here is that the Brocade SDN Controller allows the application developer to enjoy **freedom from worrying about the details**, instead being able to focus energy and resources on the tasks that are central to the application itself.
+![layers - flow optimizer](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/layers-bfo.PNG)
 
-### Freedom From Details
+The above diagram shows an application which is able to concentrate on its core value - providing a robust and innovative policy-based solution - by making use of the Flow Optimizer layer below, which takes care of the details of device communication. Thus allowing the application to concentrate on its own value proposition.
+
+### Freedom from Details
 
 If you or your organization is focusing on building an SDN application that provides some intelligent type of policy-based functionality, you don't want to waste your time and resources on the details of plumbing the network to perform rudimentary tasks. In fact, the whole point of being 'software-defined' is that you can leverage other components to do the dirty work for you - the nitty gritty details.
 
@@ -50,7 +54,9 @@ Consider what it took to build software in the past: functionality that everybod
 
 But not so today. Today in software we have libraries or JARs that implement these details for us, and we use these pre-existing components every time we develop software.
 
-The same is true with Brocade's SDN controller. Applications such as Path Explorer, Element Management System, and Flow Optimizer provide implementation details, which means that we SDN application developers don't need to.   
+The same is true with Brocade's SDN controller. Applications such as Path Explorer, Element Management System, and Flow Optimizer provide implementation details, which means that we SDN application developers don't need to. 
+
+![Freedom from Details](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/freedom-details.PNG)  
 
 ### Intents
 
