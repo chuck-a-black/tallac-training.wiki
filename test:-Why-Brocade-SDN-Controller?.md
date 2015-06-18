@@ -107,9 +107,9 @@ Thankfully the Brocade SDN Controller, with the declarative interfaces of the Pa
 
 Hopefully this information has provided some information regarding why the Brocade SDN Controller may be the right choice for you. It provides:
 
-* **Archetype**s
+* Helpful **Archetypes**
 * A **stable** development environment
-* **Layering** of functionality
+* Effective **Layering** of functionality
 * Handling of **device details**
 * **Intents**-based APIs
 * Promotion of **Declarative** functionality
