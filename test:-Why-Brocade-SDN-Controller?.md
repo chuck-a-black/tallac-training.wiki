@@ -105,11 +105,13 @@ Thankfully the Brocade SDN Controller, with the declarative interfaces of the Pa
 
 ### Conclusion
 
-Hopefully this information has provided some information regarding why the Brocade SDN Controller may be the right choice for you. It provides:
+We have provided some information regarding why the Brocade SDN Controller may be the right choice for you. The controller presents to application developers:
 
-* Helpful **Archetypes**
+* Helpful **archetypes**
 * A **stable** development environment
-* Effective **Layering** of functionality
+* Effective **layering** of functionality
 * Handling of **device details**
 * **Intents**-based APIs
-* Promotion of **Declarative** functionality
+* Promotion of **declarative** functionality
+
+Of course you are free to chose whatever ODL distribution you desire, and they are all good options. But if any of the items listed above are important to you, you would be wise to consider the Brocade SDN Controller.
