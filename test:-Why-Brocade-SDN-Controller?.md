@@ -73,15 +73,17 @@ Speaking of intentions...
 
 ### Intents
 
-In the domain of SDN controllers and technology, it seems like all we hear about is the idea of 'intents':
+In the domain of SDN controllers and technology, conversation often turns to the topic of 'intents':
 
-* **ONF NBI WG**: The north-bound interface (NBI) working group in ONF is focused on "intents".
-* **ONOS**: The ONOS controller has specific "intents" APIs.
+* **ONF NBI WG**: The north-bound interface (NBI) working group in the Open Networking Foundation (ONF) is focused on defining "intents" for use in APIs for SDN controllers.
+* **ONOS**: The ONOS controller has specific "intents" APIs for use by SDN application developers.
 * **Vendors**: Many vendors are supporting "intents"-based functionality and APIs in their proprietary controllers.
 
-So where does the Brocade SDN controller stand regarding this idea of "intents"? As it turns out, the applications added to the ODL controller by Brocade provide intents-type of APIs. So when you use an application such as the Path Explorer, and request that the controller create a path between two end nodes, you are really specifying a host-level intent, and the Path Explorer is providing that intent-type of functionality. In the same way, when you use the Flow Optimizer, you are specifying "intents" for QoS and other characteristics for traffic patterns in the network.
+So where does the Brocade SDN controller stand regarding this idea of "intents"? As it turns out, the applications added to the ODL controller by Brocade provide APIs which are functionally equivalent to many of the "intents" mentioned by the organizations listed above. When you use an application such as the Path Explorer, and request that the controller create a path between two end node IP addresses, you are really specifying a host-level intent. And the Path Explorer provides that host intent level of functionality. 
 
-You specify the intentions, and the network turns those intentions into network reality.
+In the same way, when you use the Flow Optimizer, you are specifying "intents" for QoS and other characteristics related to desired traffic shaping behavior in the network.
+
+Your application can specify the intentions, and the network turns those intentions into network reality.
 
 ![intents](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/intents.PNG)
 
@@ -89,7 +91,7 @@ The figure above shows the 'intent' level of API provided by the Path Explorer a
 
 The concept of 'intents' points us in the direction of creating software applications that are 'declarative' in nature, which leads to the following topic...
 
-### Declarative not Imperative
+### Declarative rather than Imperative
 
 Most of us are familiar with the idea of 'declarative' programming languages. The idea of declarative languages is that the developer specifies 'what' result is desired; and the system is responsible for determining 'how' that desired result is to be accomplished.
 
@@ -97,4 +99,17 @@ This is fundamentally what is true with an intents-based interface. You specify 
 
 One of the main complaints lodged against SDN, and against Openflow in particular, is that the controller provides only a very low-level interface between specific devices and the application programmer. This situation causes the SDN application developer to specify precisely how the device is to behave. In many cases, this required focus on the 'how' details has made it difficult for SDN application developers to make significant progress towards creating newer and better networking solutions.
 
+One of the goals of MD-SAL is to enable applications to operate in a more declarative manner, through the use of models of devices in the MD-SAL data store. Unfortunately today, ODL _by itself_ does not elevate the level of device interaction to a more abstract, declarative level.
+
 Thankfully the Brocade SDN Controller, with the declarative interfaces of the Path Explorer and Flow Optimizer, has made it possible for SDN application developers to focus on turning their innovative SDN ideas into real-world solutions, without having to worry about the details of devices or the imperative nature of other SDN APIs today.
+
+### Conclusion
+
+Hopefully this information has provided some information regarding why the Brocade SDN Controller may be the right choice for you. It provides:
+
+* **Archetype**s
+* A **stable** development environment
+* **Layering** of functionality
+* Handling of **device details**
+* **Intents**-based APIs
+* Promotion of **Declarative** functionality
