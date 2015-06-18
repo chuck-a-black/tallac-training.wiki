@@ -6,45 +6,45 @@ I believe that the controller choice matters. In the following sections I hope t
 
 ### MD-SAL Archetypes
 
-When MD-SAL first poked its nose over the horizon, us SDN developers were required to build everything from scratch - directories for model, provider, etc; and feature and pom xml files for defining the components and dependencies of our application. Then thankfully the ODL MD-SAL development community created a Maven archetype for building MD-SAL applications, which would handle all of this for us. That was a major leap forward.
+When MD-SAL first poked its nose over the horizon, us SDN developers were required to build everything from scratch - creating directories and files for our model and provider, and creating feature and pom xml files for defining the components and dependencies of our application. Then thankfully the ODL MD-SAL development community threw us a bone by created a Maven archetype for building MD-SAL applications, which would handle all of this for us. That was a major leap forward.
 
-However, not all archetypes are created equal. The best evidence of this fact is that ODL itself has made multiple attempts at providing a good archetype. Some were too complicated for any but the most advanced MD-SAL insider. Others are so simple and bland as to not provide enough of the framework, such that doing things like connecting to the Data Broker or handling RPCs required building again from scratch.
+However, not all archetypes are created equal. The best evidence of this fact is that ODL itself has made multiple attempts at providing a good archetype. Some were too complicated for any but the most advanced MD-SAL insider. Others are so simple and bland as to not provide enough of the framework, such that doing things like connecting to the Data Broker or handling RPCs required building that functionality from scratch.
 
-The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make creating MD-SAL applications a much easier task.
+The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make creating MD-SAL applications a much achievable goal.
 
 ![sample archetype image](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/sample-archetype.PNG)
 
-Another issue with the ODL MD-SAL archetypes is that both the archetypes and the ODL which they use are regularly changing. These archetypes tend to be built against the latest build of ODL. Consequently, when ODL makes a significant change of some type, the archetype will break. This can obviously be a problem, as you don't know at any point in time if the archetype is actually going to work or not.
+Another issue with the ODL MD-SAL archetypes is that both the archetypes, and the ODL which they use, are regularly changing. These archetypes tend to be built against the latest build of ODL. Consequently, when ODL makes a significant change of some type, the archetype will break. This can obviously be a problem, as you don't know at any point in time if the archetype is actually going to work or not.
 
-In contrast, using the Brocade repository for ODL guarantees a fixed version of both the ODL components and the archetypes. Consequently consistency is guaranteed and builds will work throughout the lifetime of the version of the Brocade SDN Controller that you are using. And when you move to a newer version, you know that that archetype will work with the associated ODL as well.
+In contrast, using the Brocade repository for ODL guarantees a fixed version of both the ODL components and the archetypes. Consequently consistency is guaranteed and builds will work throughout the lifetime of the version of the Brocade SDN Controller that you are using. And when you move to a newer version, you know that that archetype will work with the associated Brocade version of ODL as well.
 
 ### Stability
 
-One of the issues related to building against OpenDaylight alone is choosing which build of ODL to use. 
+One of the issues related to building against OpenDaylight is choosing which build of ODL to use. 
 
-* **The latest?** How much testing has been done on the latest? Quite often, things are broken during mid-cycle, as changes are made for supporting a newer version of this or that dependency, code may break and cause disruption to your development cycle.
+* **The latest?** How much testing has been done on the latest? Sometimes, things get broken on daily builds, as changes are made for supporting a newer version of this or that dependency. When ODL builds are broken, disruptions to your own development cycle will occur as well.
 
 * **The latest stable version?** This is certainly safer. But how stable is this version? How much testing has it undergone? 
 
-This is the age-old question related to open source projects, and is often why organizations tend to favor versions that have gone through the extra testing required for release by a major vendor. Brocades performs extra testing on released versions of ODL, which still keeping pace with the regular release cycles of ODL. Meaning that you get a version of the software that is both up-to-date, and thoroughly tested. Tools (such as the archetypes) will just work - no issues related to version or dependency changes making your code no longer work.
+These are the common questions related to open source projects, and is often why organizations tend to favor versions that have gone through the extra testing required for release by a major vendor. Brocade performs extra testing on versions of ODL against which it will release the Brocade SDN controller, while still keeping pace with the regular release cycles of ODL. Meaning that you get a version of the software that is both up-to-date, and thoroughly tested. Tools (such as the archetypes) will just work - no issues related to version or dependency changes making your code no longer work. And no fear of daily builds breaking your environment.
 
-And to clarify - this is not a slam on open source projects in general, or on OpenDaylight in particular. There is nothing inherently wrong with the fluid and dynamic nature of open source projects. We are used to this and accept it, and even welcome it because it gets us so features and capabilities much faster than would otherwise be possible. However at some point, there is value in having a solid, stable, unmoving foundation; and this is what the Brocade SDN Controller provides.
+And to clarify - this is not a slam on open source projects in general, or on OpenDaylight in particular. There is nothing inherently wrong with the fluid and dynamic nature of open source projects. We developers are used to living in this environment and accepting it, and even welcome it because it gets us features and capabilities much faster than would otherwise be possible. However at some point, there is value in having a solid, stable, unmoving foundation; and this is what the Brocade SDN Controller provides.
 
 ### Layers
 
-One of the major 'selling points', if you will, of ODL and its use of MD-SAL technology at its core, is the idea that this technology makes it easier to build layers of functionality on top of each other. Of course this has always been *possible*. But MD-SAL provides a structure and a standard way of doing this.
+One of the major 'selling points', if you will, of ODL and its use of MD-SAL technology at its core, is the idea that this technology makes it easier to build layers of functionality on top of each other. Of course this has always been *possible*. But MD-SAL provides a structure and a standard way of doing this. But be aware - MD-SAL doesn't provide this itself; rather it enables layers and even encourages it. But providing those layers is not done by MD-SAL itself - these layers must be built and added as features to ODL.
 
-A case in point is the Path Explorer application, provided by Brocade. For developers interested in developing applications on top of an Openflow network, this application provides connectivity between two hosts in the network, allowing the application developer to focus on the functions that are important, rather than having to worry about the low-level details of the underlying networking devices and protocols.
+An example of such a layer is the Path Explorer application, provided by Brocade. For developers interested in developing applications on top of an Openflow network, this application provides connectivity between two hosts in the network, allowing the application developer to focus on the functions that are important to its own solution, rather than having to worry about the low-level details of the underlying networking devices and protocols.
 
 ![bvc-layers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/layers-pe.PNG)
 
-The figure above shows the Path Explorer providing host-to-host connectivity using Openflow on devices in the network. Notice that your application - and other applications as well - need not worry about details regarding topology, paths, etc. - that capability is contained within the Path Explorer application. And the applications above can utilize that functionality, rather than having to implement it themselves. This is the value of layering.
+The figure above shows the Path Explorer providing host-to-host connectivity using Openflow on devices in the network. Notice that your application - and other applications as well - need not worry about details regarding topology, paths, etc. - that capability is provided by the Path Explorer application. And the applications above can utilize that functionality, rather than having to implement it themselves. This is the value of layering.
 
-Another example of this layering is the Flow Optimizer application. The flow optimizer allows an administrator to create profiles that cause traffic to be dropped, redirected, metered, and marked (for prioritization). This application also presents a handy REST API for creating these profiles. Consequently, the application developer can create policy-based applications at a high level of abstraction, and allow the Flow Optimizer application to handle the details of setting these traffic parameters on the devices themselves.
+Another example of this layering is the Flow Optimizer application. The flow optimizer allows an administrator to create profiles that cause traffic to be dropped, redirected, metered, and marked for prioritization. The application allows layering by providing a REST API for creating these profiles. Consequently, the application developer can create policy-based applications at a high level of abstraction, and allow the Flow Optimizer application to handle the details of setting these traffic parameters on the devices themselves.
 
 ![layers - flow optimizer](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/layers-bfo.PNG)
 
-The above diagram shows an application which is able to concentrate on its core value - providing a robust and innovative policy-based solution - by making use of the Flow Optimizer layer below, which takes care of the details of device communication. Thus allowing the application to concentrate on its own value proposition.
+The above diagram shows an application which is able to concentrate on its core value - providing a robust and innovative policy-based solution - by making use of the Flow Optimizer layer below, which takes care of the details of device communication.
 
 On that topic of the details of device communication...
 
