@@ -6,11 +6,11 @@ I believe that the controller choice matters. In the following sections I hope t
 
 ### MD-SAL Archetypes
 
-When MD-SAL first poked its nose over the horizon, us SDN developers were required to build everything from scratch - creating directories and files for our model and provider, and creating feature and pom xml files for defining the components and dependencies of our application. Then thankfully the ODL MD-SAL development community threw us a bone by created a Maven archetype for building MD-SAL applications, which would handle all of this for us. That was a major leap forward.
+When MD-SAL first poked its nose over the horizon, us SDN developers were required to build everything from scratch - creating directories and files for our model and provider, and creating feature and pom xml files for defining the components and dependencies of our application. Then thankfully the ODL MD-SAL development community threw us a bone by creating a Maven archetype for building MD-SAL applications, which would handle all of this for us. That was a major leap forward.
 
 However, not all archetypes are created equal. The best evidence of this fact is that ODL itself has made multiple attempts at providing a good archetype. Some were too complicated for any but the most advanced MD-SAL insider. Others are so simple and bland as to not provide enough of the framework, such that doing things like connecting to the Data Broker or handling RPCs required building that functionality from scratch.
 
-The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make creating MD-SAL applications a much achievable goal.
+The Brocade archetype, IMO, provides just the right balance of simplicity and functionality. The necessary pieces are there for creating a useful MD-SAL application; and the complexity is absent, such as to make creating MD-SAL applications a much more achievable goal.
 
 ![sample archetype image](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/sample-archetype.PNG)
 
